@@ -1,0 +1,15 @@
+# Ignore compiled class files
+*.class
+
+# Ignore backup and temporary files
+*.log
+*.tmp
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore OS-generated trash
+.DS_Store
+
+# Ignore MySQL connector jars (optional, but recommended)
+lib/*.jar
